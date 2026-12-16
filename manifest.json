@@ -1,0 +1,18 @@
+[
+  {
+    "id": "toan-11-kntt-tap-1-ly-thuyet-va-bai-tap",
+    "title": "Toán 11 KNTT - Tập 1 Lý thuyết và Bài tập",
+    "subject": "Toán 11",
+    "cover": "pages/toan-11-kntt-tap-1-ly-thuyet-va-bai-tap/cover.webp",
+    "pageCount": 46,
+    "pagesPath": "pages/toan-11-kntt-tap-1-ly-thuyet-va-bai-tap"
+  },
+  {
+    "id": "toan-11-kntt-tap-2-loi-giai-chi-tiet",
+    "title": "Toán 11 KNTT - Tập 2 Lời giải chi tiết",
+    "subject": "Toán 11",
+    "cover": "pages/toan-11-kntt-tap-2-loi-giai-chi-tiet/cover.webp",
+    "pageCount": 51,
+    "pagesPath": "pages/toan-11-kntt-tap-2-loi-giai-chi-tiet"
+  }
+]
